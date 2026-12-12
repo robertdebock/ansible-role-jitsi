@@ -6,3 +6,4 @@ roles:
   - name: robertdebock.prosody
 collections:
   - name: community.general
+  - name: community.crypto
